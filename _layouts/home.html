@@ -1,0 +1,86 @@
+---
+layout: default
+---
+{%- comment -%}
+  Custom landing page (replaces Chirpy's default post list).
+  Content comes from _data/home.yml and _data/about.yml.
+{%- endcomment -%}
+{% include lang.html %}
+{% assign h = site.data.home %}
+{% assign a = site.data.about %}
+
+<div id="home-landing" class="px-xl-1">
+
+  <section class="home-hero">
+    {% if site.avatar %}
+      <img class="home-photo" src="{{ site.avatar | relative_url }}" alt="{{ a.name }}" width="160" height="160">
+    {% endif %}
+    <div class="home-intro">
+      <h1 class="home-name">{{ a.name }} <span class="home-name-ko">{{ a.name_ko }}</span></h1>
+      <div class="home-role">{{ h.role }}</div>
+      <div class="home-statement">{{ h.statement | markdownify }}</div>
+      <div class="home-links">
+        <a class="home-btn home-btn-primary" href="{{ '/about/' | relative_url }}"><i class="fas fa-user"></i> About</a>
+        {% for l in a.links %}
+          {% if l.url contains '://' or l.url contains 'mailto:' %}
+            {% assign href = l.url %}
+          {% else %}
+            {% assign href = l.url | relative_url %}
+          {% endif %}
+          <a class="home-btn" href="{{ href }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <h2 class="home-section-title">Selected Research</h2>
+    <div class="home-featured">
+      {% for f in h.featured %}
+        <article class="feat-card">
+          <div class="feat-visual">
+            {% if f.image %}
+              <img src="{{ f.image | relative_url }}" alt="{{ f.label }}">
+            {% else %}
+              <span class="feat-label">{{ f.label }}</span>
+            {% endif %}
+          </div>
+          <div class="feat-body">
+            <h3 class="feat-title">{{ f.title }}</h3>
+            <div class="feat-venue">{{ f.venue }}</div>
+            <div class="feat-desc">{{ f.desc | markdownify }}</div>
+            <div class="feat-foot">
+              <div class="feat-tags">
+                {% for t in f.tags %}<span class="feat-tag">{{ t }}</span>{% endfor %}
+              </div>
+              {% if f.paper or f.code %}
+                <div class="feat-links">
+                  {% if f.paper %}<a href="{{ f.paper }}" target="_blank" rel="noopener">[Paper]</a>{% endif %}
+                  {% if f.code %}<a href="{{ f.code }}" target="_blank" rel="noopener">[Code]</a>{% endif %}
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+    <a class="home-more" href="{{ '/about/' | relative_url }}">All publications, projects &amp; experience →</a>
+  </section>
+
+  {% assign recent = site.posts | where_exp: 'p', 'p.hidden != true' %}
+  {% if recent.size > 0 %}
+    <section class="home-section">
+      <h2 class="home-section-title">Recent Posts</h2>
+      <ul class="home-posts">
+        {% for p in recent limit: 5 %}
+          <li>
+            <span class="home-post-date">{{ p.date | date: '%Y.%m.%d' }}</span>
+            <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+      <a class="home-more" href="{{ '/archives/' | relative_url }}">All posts →</a>
+    </section>
+  {% endif %}
+
+</div>

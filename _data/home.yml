@@ -1,0 +1,41 @@
+# ------------------------------------------------------------------
+# Home page content. Edit here; the layout is _layouts/home.html.
+# image: optional. Put a figure in assets/img/research/ and set e.g.
+#        image: /assets/img/research/sgme-had.png
+# ------------------------------------------------------------------
+
+role: Data Science · Seoul Women's University
+statement: >-
+  I build **Physical AI for industry**: using **physics-informed synthetic
+  data** to detect risks on real process lines and trace their root causes.
+
+featured:
+  - title: Stage-Gated Multi-Expert Model for Hard Anomaly Detection in Electric Sintering Furnaces
+    venue: IEIE Journal · 2026 · Sole first author
+    label: SGME-HAD
+    desc: >-
+      Synthesized physics- and process-based anomalies from PLC data of 53
+      normal sintering cycles, then switched specialized experts by process
+      stage. **Macro Event-F1 0.9126** with **0.0218 false alarms/h**.
+    tags: [Physics-Informed AI, Synthetic Anomalies, Time Series]
+    # image: /assets/img/research/sgme-had.png
+    # paper: https://...
+
+  - title: How Far Can Synthetic Data Be Trusted? Mode Collapse and Rare Patterns
+    venue: AI Privacy Protection Lab · 2025–2026
+    label: Synthetic Data
+    desc: >-
+      Studied how generative models (DCGAN, VQ-VAE, ICL Transformer) lose rare
+      patterns and distribution tails under recursive training, and how that
+      shifts the privacy–utility trade-off.
+    tags: [Generative Models, PRDC / FID, Privacy]
+    # image: /assets/img/research/mode-collapse.png
+
+  - title: Detecting Personal Information Exposure in Fashion Review Images
+    venue: KIIT Fall Conference · 2025 · 🏅 Bronze Paper Award
+    label: Vision
+    desc: >-
+      Built a labeled dataset of faces, license plates and signs in review
+      images and benchmarked YOLOv8/11/12 on accuracy and speed.
+    tags: [Object Detection, YOLO, Dataset]
+    # image: /assets/img/research/privacy-detection.png
