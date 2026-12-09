@@ -1,126 +1,190 @@
 # ------------------------------------------------------------------
-# All About-page content. Copy a block to add an item.
-# Markdown (**bold**, [link](url)) works in bio, interests and notes.
+# All About-page content lives here.
+# To add a paper, project or award, copy one block and edit it —
+# no HTML needed. Markdown (**bold**, [link](url)) works in text fields.
+# Links are optional: leave a field out and its button disappears.
 # ------------------------------------------------------------------
 
-bio: |
-  I am an undergraduate in the **Department of Data Science at Seoul Women's University** (B.S. expected Feb. 2027).
+name: Chaeyeon Kim
+name_ko: 김채연
 
-  I am interested in **Physical AI for industry**. Failures are rare on real process lines, so I study how **physics-informed synthetic data** can train AI to **detect risks** on manufacturing sites and **trace their root causes**.
+bio: >-
+  I am an undergraduate in the **Department of Data Science at Seoul Women's
+  University** (B.S. expected Feb. 2027).
+
+
+  I am interested in **Physical AI for industry**. Failures are rare on real
+  process lines, so I study how **physics-informed synthetic data** can train
+  AI to **detect risks** on manufacturing sites and **trace their root causes**.
 
 links:
   - label: Email
+    icon: fas fa-envelope
     url: mailto:chaeyeon5194@naver.com
   - label: GitHub
+    icon: fab fa-github
     url: https://github.com/chaeyeoniklmw
   - label: CV (EN)
+    icon: fas fa-file-pdf
     url: /assets/cv/CV_EN.pdf
   - label: CV (KO)
+    icon: fas fa-file-pdf
     url: /assets/cv/CV_KO.pdf
 
 interests:
-  - name: Physical AI for Industry
-    detail: risk detection and root-cause analysis on real process lines
-  - name: Physics-Informed Synthetic Data
-    detail: anomaly synthesis when real failure data is scarce
-  - name: Generative Model Reliability
-    detail: mode collapse, rare-pattern coverage, privacy–utility trade-off
+  - Physical AI for Industry
+  - Physics-Informed AI
+  - Synthetic Data
+  - Industrial Risk Detection
+  - Root Cause Analysis
 
 publications:
-  - title: A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard Anomaly Detection in Electric Sintering Furnaces
-    venue: Journal of the Institute of Electronics and Information Engineers (**KCI**), Vol. 63, No. 11, 2026
-    note: Sole first author
-    link: https://doi.org/10.5573/ieie.2026.63.11.135
-    link_label: DOI
-  - title: Detecting Personal Information Exposure in Fashion E-Commerce Review Images Using Deep Learning
-    venue: Korean Institute of Information Technology (KIIT) Fall Conference, 2025
-    note: 🏆 Bronze Paper Award
+  - title: >-
+      A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard
+      Anomaly Detection in Electric Sintering Furnaces
+    venue: Journal of the Institute of Electronics and Information Engineers (IEIE), Vol. 63, No. 11, pp. 135–148
+    year: 2026
+    note: Sole first author · KCI · DOI 10.5573/ieie.2026.63.11.135
+    badge: Journal
+    paper: https://doi.org/10.5573/ieie.2026.63.11.135
+
+  - title: >-
+      Detecting Personal Information Exposure in Fashion E-Commerce Review
+      Images Using Deep Learning
+    venue: Korean Institute of Information Technology (KIIT) Fall Conference
+    year: 2025
+    note: 🏅 Bronze Paper Award
+    badge: Conference
+    # paper: https://...
 
 patents:
-  - title: Heater Degradation Detection Using Relative Electrical States Across Heating Zones and Normal Profiles by Process Progress
-    status: Provisional applications filed (KR, US)
+  - title: >-
+      Heater Degradation Detection Using Relative Electrical States Across
+      Heating Zones and Normal Profiles by Process Progress
+    status: Provisional applications filed (KR & US)
+    desc: >-
+      Combines relative electrical states across zones, progress-specific
+      deviations from normal profiles and accumulated degradation indicators.
 
 education:
   - school: Seoul Women's University
     degree: B.S. in Data Science
-    period: Mar '22 ~ Feb '27 (expected)
+    period: 2022.03 – 2027.02 (expected)
 
-experience:
+research:
   - org: AI Privacy Protection Lab, Seoul Women's University
     role: Undergraduate Researcher
-    period: Sep '25 ~ Feb '26
-    desc: Mode collapse and rare-pattern loss in generative models; LVLM-based privacy protection
+    period: 2025.09 – 2026.02
+    sub: Department of Information Security
+    items:
+      - Ran synthetic-data experiments with DCGAN, VQ-VAE and ICL Transformer; analyzed privacy–utility trade-offs under recursive training.
+      - Investigated rare-pattern and distribution-tail loss under mode collapse; explored stabilization through data curation.
+      - Reviewed quality, diversity and coverage metrics (PRDC, Improved Precision & Recall, FID).
+      - Wrote a research plan on mode-collapse assessment; led and joined generative-model paper seminars.
+      - Contributed to an integrated recognition–reasoning–protection framework for personal information using vision-language models (LVLM).
+      - Maintained the lab website.
 
-research_projects:
-  - title: National R&D Proposals — 3 of 4 selected for funding
-    context: AI Privacy Protection Lab
-    date: "'25 ~ '26"
-  - title: CryptoLab Consortium Project (with SNU, Yonsei, KISA)
-    context: AI Privacy Protection Lab
-    date: "'25 ~ '26"
-  - title: Kakao Tech for Impact — App service with ZAONE
-    context: Industry–Academia Project
-    date: Sep '26 ~ Dec '26
+proposals:
+  - org: National R&D Proposals — AI Privacy Protection Lab
+    period: ""
+    sub: Contributed to 4 proposals, **3 selected for funding**
+    items:
+      - "Synthetic data evaluation: mode-collapse assessment plan linking PRDC/FID diversity and coverage with re-identification risk."
+      - "Unstructured data protection: PII detection, de-identification and utility preservation for video, audio and text."
+      - "Foundation model privacy: controls on sensitive-information inference via internal representations, reasoning paths and outputs."
+      - "LVLM privacy: research plan using open-vocabulary recognition, visual grounding and chain-of-thought reasoning."
+  - org: CryptoLab Consortium Project — AI Privacy Protection Lab
+    period: ""
+    sub: Consortium with Seoul National Univ., Yonsei Univ., KISA and Seoul Women's Univ.
+    items:
+      - Investigated utility preservation and re-identification risk evaluation for body-cam, drone and CCTV footage.
+      - Compared attack-based evaluations (e.g., membership inference) against RFP performance criteria.
+  - org: Kakao Industry–Academia Project — Tech for Impact
+    period: 2026.09 – 2026.12
+    sub: Collaboration of ZAONE, Kakao corporate mentors and Seoul Women's University
+    items:
+      - Built a service that resolves internal bottlenecks for ZAONE, a human-resource company. [kakaozaone.site](https://kakaozaone.site)
 
 projects:
-  - title: Memody — Music & Place Journal App
-    context: GURU2, Seoul Women's University · 🏆 Excellence Award
-    date: Feb '26
-  - title: Food Blood-Glucose Prediction AI
-    context: Google Solution Challenge APAC
-    date: "'25"
-  - title: Newgal — News-Based Investment Signal System
-    context: TAVE
-    date: "'25"
-  - title: Pregnancy Outcome Prediction
-    context: LG Aimers 6th
-    date: "'25"
+  - title: Privacy Exposure Detection in Fashion Review Images
+    org: Capstone Design, Seoul Women's University
+    year: 2025
+    award: KIIT Fall Conference Bronze Paper Award
   - title: VishingGuard — Voice Phishing Detection Service
-    context: GDSC Solution Challenge
-    date: "'23"
+    org: GDSC Solution Challenge
+    year: 2023
+  - title: Newgal — News-Based Investment Signal System
+    org: TAVE
+    year: 2025
+  - title: Food Blood-Glucose Prediction AI
+    org: Google Solution Challenge APAC
+    year: 2025
+  - title: Pregnancy Outcome Prediction
+    org: LG Aimers 6th
+    year: 2025
+  - title: Memody — Music & Place Journal App
+    org: GURU2, Seoul Women's University
+    year: 2026
+    award: Excellence Award
+
+awards:
+  - title: GURU2 Android App Development — Excellence Award
+    org: Seoul Women's University
+    year: 2026
+  - title: KIIT Fall Conference — Bronze Paper Award
+    org: Personal information exposure detection in fashion review images
+    year: 2025
+  - title: Outstanding Mentoring Team Award
+    org: Seoul Women's University
+    year: 2024
 
 teaching:
   - org: LG Discovery Lab Seoul
     role: University CREW · Youth AI Tutor
-    period: Aug '24 ~ Jun '26
-  - org: Seoul Women's University Mentoring Program
-    role: Mentor · 🏆 Outstanding Mentoring Team Award
-    period: "'24"
+    period: 2024.08 – 2026.06
+    desc: >-
+      Taught AI agents, language, vision and data intelligence, AI humans,
+      SLAM-based driving and smart-factory defect classification (EXAONE).
+      Long-term mentor for an 8-week project on LG's MAVIN CLOUD AI platform.
   - org: Changdong Youth Center
     role: Digital Education Intern
-    period: Aug '24 ~ Dec '24
+    period: 2024.08 – 2024.12
+    desc: Hands-on workshops on 3D printing, laser cutting and robot coding.
   - org: Nowon And Teacher
-    role: Coding & Maker Instructor
-    period: Mar '23 ~ Present
+    role: Instructor
+    period: 2023.03 – Present
+    desc: Coding and prototyping with MODI IoT modules; drone, AR and VR workshops.
+  - org: Alpaco
+    role: AI Education Mentor
+    period: ""
+    desc: Mentored learners in an AI education program.
   - org: KT Online Mentoring Program
     role: Mentor
-    period: "'24, '26"
+    period: 2024.05 – 2024.10 / 2026.05 – 2026.12
+    desc: Online math and English tutoring for middle-school students.
 
-activities:
-  - org: GDG on Campus SWU
+leadership:
+  - org: GDG on Campus SWU (Google Developer Groups)
     role: Organizing Team
-    period: Sep '23 ~ Sep '25
-  - org: TAVE (AI & Data Science Club)
+    period: 2023.09 – 2025.09
+    desc: Ran study groups and club activities; supported service deployment and demo-day booths.
+  - org: TAVE
     role: AI Division Lead
-    period: Mar '25 ~ Aug '25
-  - org: HYBLOCK (Hanyang Univ. Blockchain Society)
-    role: RWA research · Medium article
-    period: Mar '26 ~ Mar '27
+    period: 2025.03 – 2025.08
+    desc: Coordinated the AI division; joined a news theme classification project.
+  - org: HYBLOCK (Hanyang University Blockchain Society)
+    period: 2026.03 – 2027.03
+    desc: >-
+      Research and presentations on real-world assets (RWA) and cross-chain
+      technologies; published an article on RWA tokenization and liquidity
+      analysis on Medium.
 
 skills:
-  - category: AI & Data
-    items:
-      - label: Languages
-        value: Python, R, SQL
-      - label: Models
-        value: TCN, DCGAN, VQ-VAE, KoBERT, ELECTRA, LightGBM, YOLO
-  - category: Development
-    items:
-      - label: Languages
-        value: Java, Kotlin
-      - label: Tools
-        value: FastAPI, Docker, GCP, MySQL, Room DB, Git
-  - category: Certification
-    items:
-      - label: ADsP
-        value: Advanced Data Analytics Semi-Professional (2024)
+  - group: Programming
+    items: [Python, Java, R, SQL, Kotlin]
+  - group: AI & ML
+    items: [LightGBM, TCN, DCGAN, VQ-VAE, KoBERT, ELECTRA]
+  - group: Development & Data
+    items: [MySQL, Room DB, FastAPI, Docker, GCP, Git]
+  - group: Certifications
+    items: ["ADsP (2024.09)"]
