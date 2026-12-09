@@ -44,7 +44,7 @@ order: 1
 <li class="pub-item">
 <div class="pub-title">{{ p.title }}</div>
 <div class="pub-note">{{ p.status }}</div>
-<div class="pub-authors">{{ p.desc }}</div>
+{%- if p.desc -%}<div class="pub-authors">{{ p.desc }}</div>{%- endif -%}
 </li>
 {%- endfor -%}
 </ul>
