@@ -209,3 +209,13 @@
 .org-mono-sm { font-size: 0.72rem; }
 .org-fa { font-size: 1.5rem; background: #fff; }
 .org-body { flex: 1; min-width: 0; }
+
+/* ---------- custom: plain project list ---------- */
+.proj-list { padding-left: 1.1rem; margin: 0; }
+.proj-list li { margin-bottom: 0.45rem; }
+.proj-name { font-weight: 600; color: var(--heading-color); }
+.proj-org { color: var(--text-muted-color); font-size: 0.92rem; }
+.proj-award {
+  display: inline-block; margin-left: 0.5rem; font-size: 0.8rem; font-weight: 600;
+  padding: 0.05rem 0.5rem; border-radius: 999px; color: #b7791f; background: rgba(236, 201, 75, 0.18);
+}

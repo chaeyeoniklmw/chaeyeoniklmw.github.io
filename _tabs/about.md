@@ -55,7 +55,6 @@ order: 1
 <div class="org-list">
 {%- for e in a.education -%}
 <div class="org-item">
-{%- include about/logo.html e=e -%}
 <div class="org-body">
 <div class="tl-head"><div class="tl-title">{{ e.school }}<span class="tl-role"> — {{ e.degree }}</span></div><div class="tl-period">{{ e.period }}</div></div>
 {%- if e.detail -%}<div class="tl-sub">{{ e.detail }}</div>{%- endif -%}
@@ -70,16 +69,11 @@ order: 1
 {%- capture body -%}{%- include about/timeline.html entries=a.proposals -%}{%- endcapture -%}
 {%- include about/section.html title="Research Proposals & Industry Collaboration" icon="fas fa-handshake" body=body -%}
 {%- capture body -%}
-<div class="proj-grid">
+<ul class="proj-list">
 {%- for p in a.projects -%}
-<div class="proj-card">
-<div class="proj-head"><span class="proj-title">{{ p.title }}</span><span class="tl-period">{{ p.period }}</span></div>
-<div class="proj-desc">{{ p.desc | markdownify | remove: '<p>' | remove: '</p>' }}</div>
-<div class="chip-row">{%- for t in p.tags -%}<span class="chip">{{ t }}</span>{%- endfor -%}</div>
-{%- if p.code -%}<a class="proj-link" href="{{ p.code }}" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>{%- endif -%}
-</div>
+<li><span class="proj-name">{{ p.title }}</span><span class="proj-org"> · {{ p.org }}, {{ p.year }}</span>{%- if p.award -%}<span class="proj-award">🏆 {{ p.award }}</span>{%- endif -%}</li>
 {%- endfor -%}
-</div>
+</ul>
 {%- endcapture -%}
 {%- include about/section.html title="Selected Projects & Competitions" icon="fas fa-project-diagram" body=body -%}
 {%- capture body -%}

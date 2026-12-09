@@ -13,19 +13,9 @@ bio: >-
   University** (B.S. expected Feb. 2027).
 
 
-  My interest is **Physical AI for industry**. Real process lines rarely
-  record failures, so models trained only on real data miss the risks that
-  matter most. I use **physics-informed synthetic data** to build AI that
-  **detects risks on real manufacturing sites** and **traces their root
-  causes**.
-
-
-  At ETRI, I applied this to electric sintering furnaces: I synthesized
-  physics- and process-based anomalies from PLC data and built a stage-gated
-  multi-expert detector (SGME-HAD), published as a sole-first-author journal
-  paper. At the AI Privacy Protection Lab, I studied how generative models
-  lose rare patterns under mode collapse, a key limit on how far synthetic
-  data can be trusted.
+  I am interested in **Physical AI for industry**. Failures are rare on real
+  process lines, so I study how **physics-informed synthetic data** can train
+  AI to **detect risks** on manufacturing sites and **trace their root causes**.
 
 links:
   - label: Email
@@ -78,36 +68,13 @@ patents:
 
 education:
   - school: Seoul Women's University
-    org: Seoul Women's University
-    logo: swu
-    mono: SWU
-    color: "#6B2C91"
     degree: B.S. in Data Science
     period: 2022.03 – 2027.02 (expected)
 
 research:
-  - org: ETRI (Electronics and Telecommunications Research Institute)
-    role: UST Research Intern
-    period: 2026.07 – 2026.08
-    logo: etri
-    mono: ETRI
-    color: "#0068B7"
-    sub: >-
-      Physical AI Division, Autonomous Manufacturing Intelligence Lab ·
-      Cloud-based self-learning platform for ceramic industry DX
-    items:
-      - Analyzed PLC time series from 53 normal sintering cycles and defined 11 process stages from temperature and current patterns.
-      - "Designed and synthesized physics-informed anomalies: gradual current decline, local electrical instability and delayed thermal response."
-      - Designed **SGME-HAD**, activating Extra Trees, Ridge, Graph Forecasting and TCN experts per process stage.
-      - Achieved **Macro Event-F1 0.9126** on synthetic anomalies and **0.0218 false alarms/h** on normal data (cycle-level 5-fold CV).
-      - "Outcome: sole-first-author IEIE journal paper (KCI) and provisional patent applications in Korea and the US."
-
   - org: AI Privacy Protection Lab, Seoul Women's University
     role: Undergraduate Researcher
     period: 2025.09 – 2026.02
-    logo: swu
-    mono: SWU
-    color: "#6B2C91"
     sub: "Department of Information Security · [Lab website](https://sites.google.com/view/aipl-swu)"
     items:
       - Ran synthetic-data experiments with DCGAN, VQ-VAE and ICL Transformer; analyzed privacy–utility trade-offs under recursive training.
@@ -119,8 +86,6 @@ research:
 
 proposals:
   - org: National R&D Proposals — AI Privacy Protection Lab
-    mono: R&D
-    color: "#6B2C91"
     period: ""
     sub: Contributed to 4 proposals, **3 selected for funding**
     items:
@@ -130,16 +95,11 @@ proposals:
       - "LVLM privacy: research plan using open-vocabulary recognition, visual grounding and chain-of-thought reasoning."
   - org: CryptoLab Consortium Project — AI Privacy Protection Lab
     period: ""
-    mono: CL
-    color: "#1F3A5F"
     sub: Consortium with Seoul National Univ., Yonsei Univ., KISA and Seoul Women's Univ.
     items:
       - Investigated utility preservation and re-identification risk evaluation for body-cam, drone and CCTV footage.
       - Compared attack-based evaluations (e.g., membership inference) against RFP performance criteria.
   - org: Kakao Industry–Academia Project — Tech for Impact
-    mono: K
-    color: "#FEE500"
-    text_color: "#191919"
     period: 2026.09 – 2026.12
     sub: Course-based collaboration with ZAONE
     items:
@@ -147,43 +107,25 @@ proposals:
 
 projects:
   - title: Privacy Exposure Detection in Fashion Review Images
-    period: 2025.09 – 2025.12
-    tags: [YOLOv8, YOLOv11, YOLOv12, Object Detection]
-    desc: >-
-      Built a dataset of review images labeled for faces, license plates and
-      signs; compared YOLO variants on mAP, precision, recall and FPS.
-      Led to a KIIT Bronze Paper Award.
-    # code: https://github.com/chaeyeoniklmw/...
-
+    org: Capstone Design, Seoul Women's University
+    year: 2025
+    award: KIIT Fall Conference Bronze Paper Award
   - title: VishingGuard — Voice Phishing Detection Service
-    period: 2023
-    tags: [KoBERT, Google STT, FastAPI, Docker, GCP, Android]
-    desc: >-
-      GDSC Solution Challenge. Three-level risk classification (safe /
-      warning / danger) from speech; deployed the inference service on GCP
-      and integrated it with an Android app.
-
-  - title: TAVE Newgal — News-Based Investment Signal System
-    period: 2025
-    tags: [KoBERT, ELECTRA, NLP]
-    desc: Developed and compared KoBERT / ELECTRA classifiers for 13 news themes.
-
-  - title: Google Solution Challenge APAC 2025
-    period: 2025
-    tags: [Healthcare AI, Prediction]
-    desc: AI that predicts blood-glucose response from food.
-
-  - title: LG Aimers 6th — Pregnancy Prediction Challenge
-    period: 2025
-    tags: [LightGBM, Tabular ML]
-    desc: LightGBM model predicting pregnancy outcomes from infertility patient data.
-
+    org: GDSC Solution Challenge
+    year: 2023
+  - title: Newgal — News-Based Investment Signal System
+    org: TAVE
+    year: 2025
+  - title: Food Blood-Glucose Prediction AI
+    org: Google Solution Challenge APAC
+    year: 2025
+  - title: Pregnancy Outcome Prediction
+    org: LG Aimers 6th
+    year: 2025
   - title: Memody — Music & Place Journal App
-    period: 2026.01 – 2026.02
-    tags: [Kotlin, Naver Maps SDK, Gemini API, Room DB]
-    desc: >-
-      Android app for logging music and places with Gemini/iTunes-based
-      recommendations. 🏆 GURU2 Android App Development Excellence Award.
+    org: GURU2, Seoul Women's University
+    year: 2026
+    award: Excellence Award
 
 awards:
   - title: GURU2 Android App Development — Excellence Award
@@ -200,34 +142,23 @@ teaching:
   - org: LG Discovery Lab Seoul
     role: University CREW · Youth AI Tutor
     period: 2024.08 – 2026.06
-    logo: lg
-    mono: LG
-    color: "#A50034"
     desc: >-
       Taught AI agents, language, vision and data intelligence, AI humans,
       SLAM-based driving and smart-factory defect classification (EXAONE).
       Long-term mentor for an 8-week project on LG's MAVIN CLOUD AI platform.
   - org: Changdong Youth Center
-    mono: CD
-    color: "#2E86AB"
     role: Digital Education Intern
     period: 2024.08 – 2024.12
     desc: Hands-on workshops on 3D printing, laser cutting and robot coding.
   - org: Nowon And Teacher
-    mono: NW
-    color: "#3BA55C"
     role: Instructor
     period: 2023.03 – Present
     desc: Coding and prototyping with MODI IoT modules; drone, AR and VR workshops.
   - org: Alpaco
     role: AI Education Mentor
     period: ""
-    mono: A
-    color: "#FF6B35"
     desc: Mentored learners in an AI education program.
   - org: KT Online Mentoring Program
-    mono: kt
-    color: "#E4002B"
     role: Mentor
     period: 2024.05 – 2024.10 / 2026.05 – 2026.12
     desc: Online math and English tutoring for middle-school students.
@@ -235,22 +166,14 @@ teaching:
 leadership:
   - org: GDG on Campus SWU (Google Developer Groups)
     role: Organizing Team
-    logo: gdg
-    fa: fab fa-google
-    color: "#4285F4"
     period: 2023.09 – 2025.09
     desc: Ran study groups and club activities; supported service deployment and demo-day booths.
   - org: TAVE
     role: AI Division Lead
-    mono: TAVE
-    color: "#111111"
     period: 2025.03 – 2025.08
     desc: Coordinated the AI division; joined a news theme classification project.
   - org: HYBLOCK (Hanyang University Blockchain Society)
     period: 2026.03 – 2027.03
-    logo: hyblock
-    mono: HY
-    color: "#0E1A3A"
     desc: >-
       Research and presentations on real-world assets (RWA) and cross-chain
       technologies; published an article on RWA tokenization and liquidity

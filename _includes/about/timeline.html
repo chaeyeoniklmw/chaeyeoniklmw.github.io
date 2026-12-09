@@ -5,7 +5,6 @@
 <div class="org-list">
 {%- for e in include.entries -%}
 <div class="org-item">
-{%- include about/logo.html e=e -%}
 <div class="org-body">
 <div class="tl-head">
 <div class="tl-title">{{ e.org }}{% if e.role %}<span class="tl-role"> — {{ e.role }}</span>{% endif %}</div>
