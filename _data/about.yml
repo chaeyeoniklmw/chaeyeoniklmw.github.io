@@ -55,9 +55,9 @@ publications:
     authors: "**Chaeyeon Kim**, Seungwan Woo, Ji-Yong Hwang, Hyeonwoo Oh"
     venue: Journal of the Institute of Electronics and Information Engineers (IEIE), Vol. 63, No. 11, pp. 135–148
     year: 2026
-    note: Sole first author · KCI
+    note: Sole first author · KCI · DOI 10.5573/ieie.2026.63.11.135
     badge: Journal
-    paper: https://paper.cricit.kr/user/listview/ieie2018/doc_rdoc.asp?catvalue=3&returnVal=RD_R&organCode=ieie&organCode2=ieie01&yearmonth=202611&page=1&dn=487499&step=&usernum=0&seid=
+    paper: https://doi.org/10.5573/ieie.2026.63.11.135
 
   - title: >-
       Detecting Personal Information Exposure in Fashion E-Commerce Review

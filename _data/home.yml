@@ -19,7 +19,7 @@ featured:
       stage. **Macro Event-F1 0.9126** with **0.0218 false alarms/h**.
     tags: [Physics-Informed AI, Synthetic Anomalies, Time Series]
     # image: /assets/img/research/sgme-had.png
-    paper: https://paper.cricit.kr/user/listview/ieie2018/doc_rdoc.asp?catvalue=3&returnVal=RD_R&organCode=ieie&organCode2=ieie01&yearmonth=202611&page=1&dn=487499&step=&usernum=0&seid=
+    paper: https://doi.org/10.5573/ieie.2026.63.11.135
 
   - title: How Far Can Synthetic Data Be Trusted? Mode Collapse and Rare Patterns
     venue: AI Privacy Protection Lab · 2025–2026
