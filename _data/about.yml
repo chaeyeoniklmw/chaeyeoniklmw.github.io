@@ -52,7 +52,6 @@ publications:
   - title: >-
       A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard
       Anomaly Detection in Electric Sintering Furnaces
-    authors: "**Chaeyeon Kim**, Seungwan Woo, Ji-Yong Hwang, Hyeonwoo Oh"
     venue: Journal of the Institute of Electronics and Information Engineers (IEIE), Vol. 63, No. 11, pp. 135–148
     year: 2026
     note: Sole first author · KCI · DOI 10.5573/ieie.2026.63.11.135
@@ -62,7 +61,6 @@ publications:
   - title: >-
       Detecting Personal Information Exposure in Fashion E-Commerce Review
       Images Using Deep Learning
-    # authors: "**Chaeyeon Kim**, ..."   # fill in the author list
     venue: Korean Institute of Information Technology (KIIT) Fall Conference
     year: 2025
     note: 🏅 Bronze Paper Award
@@ -86,7 +84,6 @@ education:
     color: "#6B2C91"
     degree: B.S. in Data Science
     period: 2022.03 – 2027.02 (expected)
-    detail: GPA 3.73 / 4.5
 
 research:
   - org: ETRI (Electronics and Telecommunications Research Institute)

@@ -58,7 +58,7 @@ order: 1
 {%- include about/logo.html e=e -%}
 <div class="org-body">
 <div class="tl-head"><div class="tl-title">{{ e.school }}<span class="tl-role"> — {{ e.degree }}</span></div><div class="tl-period">{{ e.period }}</div></div>
-<div class="tl-sub">{{ e.detail }}</div>
+{%- if e.detail -%}<div class="tl-sub">{{ e.detail }}</div>{%- endif -%}
 </div>
 </div>
 {%- endfor -%}
