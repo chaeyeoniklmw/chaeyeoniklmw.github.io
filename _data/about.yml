@@ -9,21 +9,23 @@ name: Chaeyeon Kim
 name_ko: 김채연
 
 bio: >-
-  I am an undergraduate student in the **Department of Data Science at
-  Seoul Women's University** (B.S. expected Feb. 2027, GPA 3.73/4.5).
+  I am an undergraduate in the **Department of Data Science at Seoul Women's
+  University** (B.S. expected Feb. 2027).
 
 
-  My research focuses on **vision & spatial AI** and **anomaly detection**,
-  especially where real data is scarce. At ETRI, I designed physics- and
-  process-informed anomaly scenarios for industrial sintering furnaces and
-  built a stage-gated multi-expert detector (SGME-HAD), which became a
-  sole-first-author journal paper and a planned patent. At the AI Privacy
-  Protection Lab, I studied how generative models lose rare patterns under
-  mode collapse and how that trades off privacy and utility.
+  My interest is **Physical AI for industry**. Real process lines rarely
+  record failures, so models trained only on real data miss the risks that
+  matter most. I use **physics-informed synthetic data** to build AI that
+  **detects risks on real manufacturing sites** and **traces their root
+  causes**.
 
 
-  I am interested in building AI that is reliable in industrial settings and
-  that protects the people captured in visual data.
+  At ETRI, I applied this to electric sintering furnaces: I synthesized
+  physics- and process-based anomalies from PLC data and built a stage-gated
+  multi-expert detector (SGME-HAD), published as a sole-first-author journal
+  paper. At the AI Privacy Protection Lab, I studied how generative models
+  lose rare patterns under mode collapse, a key limit on how far synthetic
+  data can be trusted.
 
 links:
   - label: Email
@@ -40,10 +42,11 @@ links:
     url: /assets/cv/CV_KO.pdf
 
 interests:
-  - Vision & Spatial AI
-  - Generative Anomaly Synthesis
-  - Industrial Anomaly Detection
-  - Privacy-Preserving Vision
+  - Physical AI for Industry
+  - Physics-Informed AI
+  - Synthetic Data
+  - Industrial Risk Detection
+  - Root Cause Analysis
 
 publications:
   - title: >-
