@@ -1,0 +1,213 @@
+# ------------------------------------------------------------------
+# All About-page content lives here.
+# To add a paper, project or award, copy one block and edit it —
+# no HTML needed. Markdown (**bold**, [link](url)) works in text fields.
+# Links are optional: leave a field out and its button disappears.
+# ------------------------------------------------------------------
+
+name: Chaeyeon Kim
+name_ko: 김채연
+
+bio: >-
+  I am an undergraduate student in the **Department of Data Science at
+  Seoul Women's University** (B.S. expected Feb. 2027, GPA 3.73/4.5).
+
+
+  My research focuses on **vision & spatial AI** and **anomaly detection**,
+  especially where real data is scarce. At ETRI, I designed physics- and
+  process-informed anomaly scenarios for industrial sintering furnaces and
+  built a stage-gated multi-expert detector (SGME-HAD), which became a
+  sole-first-author journal paper and a planned patent. At the AI Privacy
+  Protection Lab, I studied how generative models lose rare patterns under
+  mode collapse and how that trades off privacy and utility.
+
+
+  I am interested in building AI that is reliable in industrial settings and
+  that protects the people captured in visual data.
+
+links:
+  - label: Email
+    icon: fas fa-envelope
+    url: mailto:chaeyeon5194@naver.com
+  - label: GitHub
+    icon: fab fa-github
+    url: https://github.com/chaeyeoniklmw
+  - label: CV (EN)
+    icon: fas fa-file-pdf
+    url: /assets/cv/CV_EN.pdf
+  - label: CV (KO)
+    icon: fas fa-file-pdf
+    url: /assets/cv/CV_KO.pdf
+
+interests:
+  - Vision & Spatial AI
+  - Generative Anomaly Synthesis
+  - Industrial Anomaly Detection
+  - Privacy-Preserving Vision
+
+publications:
+  - title: >-
+      Stage-Gated Multi-Expert Model for Physics- and Process-Based Hard
+      Anomaly Detection in Electric Sintering Furnaces
+    authors: "**Chaeyeon Kim** (sole first author)"
+    venue: Journal of the Institute of Electronics and Information Engineers (IEIE)
+    year: 2026
+    note: Accepted Sep. 2, 2026 · Scheduled for the Nov. 2026 issue
+    badge: Journal
+    # paper: https://...
+    # code: https://github.com/chaeyeoniklmw/...
+
+  - title: >-
+      Detecting Personal Information Exposure in Fashion E-Commerce Review
+      Images Using Deep Learning
+    # authors: "**Chaeyeon Kim**, ..."   # fill in the author list
+    venue: Korean Institute of Information Technology (KIIT) Fall Conference
+    year: 2025
+    note: 🏅 Bronze Paper Award
+    badge: Conference
+    # paper: https://...
+
+patents:
+  - title: >-
+      Heater Degradation Detection Using Relative Electrical States Across
+      Heating Zones and Normal Profiles by Process Progress
+    status: Full applications planned (KR & US)
+    desc: >-
+      Combines relative electrical states across zones, progress-specific
+      deviations from normal profiles and accumulated degradation indicators.
+
+education:
+  - school: Seoul Women's University
+    degree: B.S. in Data Science
+    period: 2022.03 – 2027.02 (expected)
+    detail: GPA 3.73 / 4.5
+
+research:
+  - org: ETRI (Electronics and Telecommunications Research Institute)
+    role: UST Research Intern
+    period: 2026.07 – 2026.08
+    sub: >-
+      Intelligent Manufacturing Research · Cloud-based self-learning platform
+      for ceramic industry DX
+    items:
+      - Analyzed PLC time series from 53 normal sintering cycles and defined 11 process stages from temperature and current patterns.
+      - "Designed and synthesized physics-informed anomalies: gradual current decline, local electrical instability and delayed thermal response."
+      - Designed **SGME-HAD**, activating Extra Trees, Ridge, Graph Forecasting and TCN experts per process stage.
+      - Achieved **Macro Event-F1 0.9126** on synthetic anomalies and **0.0218 false alarms/h** on normal data (cycle-level 5-fold CV).
+
+  - org: AI Privacy Protection Lab, Seoul Women's University
+    role: Undergraduate Researcher
+    period: 2025.09 – 2026.02
+    sub: Department of Information Security
+    items:
+      - Ran synthetic-data experiments with DCGAN, VQ-VAE and ICL Transformer; analyzed privacy–utility trade-offs under recursive training.
+      - Investigated rare-pattern and distribution-tail loss under mode collapse; explored stabilization through data curation.
+      - Reviewed quality, diversity and coverage metrics (PRDC, Improved Precision & Recall, FID).
+      - Wrote a research plan on mode-collapse assessment; joined generative-model and privacy paper seminars.
+
+proposals:
+  - org: National R&D Proposals — AI Privacy Protection Lab
+    period: ""
+    sub: Contributed to 4 proposals, **3 selected for funding**
+    items:
+      - "Synthetic data evaluation: mode-collapse assessment plan linking PRDC/FID diversity and coverage with re-identification risk."
+      - "Unstructured data protection: PII detection, de-identification and utility preservation for video, audio and text."
+      - "Foundation model privacy: controls on sensitive-information inference via internal representations, reasoning paths and outputs."
+      - "LVLM privacy: research plan using open-vocabulary recognition, visual grounding and chain-of-thought reasoning."
+  - org: CryptoLab Consortium Project — AI Privacy Protection Lab
+    period: ""
+    items:
+      - Investigated utility preservation and re-identification risk evaluation for body-cam, drone and CCTV footage.
+      - Compared attack-based evaluations (e.g., membership inference) against RFP performance criteria.
+  - org: Kakao Industry–Academia Project — Tech for Impact
+    period: 2026.09 – 2026.12
+    sub: Course-based collaboration with ZAONE
+    items:
+      - Developing an app service that expands the reuse of manufacturing waste materials as play resources.
+
+projects:
+  - title: Privacy Exposure Detection in Fashion Review Images
+    period: 2025.09 – 2025.12
+    tags: [YOLOv8, YOLOv11, YOLOv12, Object Detection]
+    desc: >-
+      Built a dataset of review images labeled for faces, license plates and
+      signs; compared YOLO variants on mAP, precision, recall and FPS.
+      Led to a KIIT Bronze Paper Award.
+    # code: https://github.com/chaeyeoniklmw/...
+
+  - title: VishingGuard — Voice Phishing Detection Service
+    period: 2023
+    tags: [KoBERT, Google STT, FastAPI, Docker, GCP, Android]
+    desc: >-
+      GDSC Solution Challenge. Three-level risk classification (safe /
+      warning / danger) from speech; deployed the inference service on GCP
+      and integrated it with an Android app.
+
+  - title: TAVE Newgal — News-Based Investment Signal System
+    period: 2025
+    tags: [KoBERT, ELECTRA, NLP]
+    desc: Developed and compared KoBERT / ELECTRA classifiers for 13 news themes.
+
+  - title: LG Aimers 6th — Pregnancy Prediction Challenge
+    period: 2025
+    tags: [LightGBM, Tabular ML]
+    desc: LightGBM model predicting pregnancy outcomes from infertility patient data.
+
+  - title: Memody — Music & Place Journal App
+    period: 2026.01 – 2026.02
+    tags: [Kotlin, Naver Maps SDK, Gemini API, Room DB]
+    desc: >-
+      Android app for logging music and places with Gemini/iTunes-based
+      recommendations. 🏆 GURU2 Android App Development Excellence Award.
+
+awards:
+  - title: GURU2 Android App Development — Excellence Award
+    org: Seoul Women's University
+    year: 2026
+  - title: KIIT Fall Conference — Bronze Paper Award
+    org: Personal information exposure detection in fashion review images
+    year: 2025
+  - title: Outstanding Mentoring Team Award
+    org: Seoul Women's University
+    year: 2024
+
+teaching:
+  - org: LG Discovery Lab
+    role: University CREW
+    period: 2024.08 – 2026.06
+    desc: Taught SLAM-based driving, smart-factory defect classification and EXAONE; mentored an 8-week advanced project.
+  - org: Changdong Youth Center
+    role: Digital Education Intern
+    period: 2024.08 – 2024.12
+    desc: Hands-on workshops on 3D printing, laser cutting and robot coding.
+  - org: Nowon And Teacher
+    role: Instructor
+    period: 2023.03 – Present
+    desc: Coding and prototyping with MODI IoT modules; drone, AR and VR workshops.
+  - org: KT Online Mentoring Program
+    role: Mentor
+    period: 2024.05 – 2024.10 / 2026.05 – 2026.12
+    desc: Online math and English tutoring for middle-school students.
+
+leadership:
+  - org: GDG on Campus
+    role: Organizing Team
+    period: 2023.09 – 2025.09
+    desc: Ran study groups and club activities; supported service deployment and demo-day booths.
+  - org: TAVE
+    role: AI Division Lead
+    period: 2025.03 – 2025.08
+    desc: Coordinated the AI division; joined a news theme classification project.
+  - org: HYBLOCK (Hanyang University Blockchain Society)
+    period: 2026.03 – 2026.12
+    desc: Research and presentations on real-world assets (RWA) and cross-chain technologies.
+
+skills:
+  - group: Programming
+    items: [Python, Java, R, SQL, Kotlin]
+  - group: AI & ML
+    items: [LightGBM, TCN, DCGAN, VQ-VAE, KoBERT, ELECTRA]
+  - group: Development & Data
+    items: [MySQL, Room DB, FastAPI, Docker, GCP, Git]
+  - group: Certifications
+    items: ["ADsP (2024.09)"]
