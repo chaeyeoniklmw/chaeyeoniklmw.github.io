@@ -1,0 +1,13 @@
+{%- comment -%}
+  Card rows: title + period on one line, subtitle below.
+  Usage: {% include about/rows.html items=list title="org" sub="role" date="period" desc="desc" %}
+{%- endcomment -%}
+<div class="common-list-grid">
+{%- for it in include.items -%}
+<div class="glass-card common-item-row">
+<div class="item-header-grid"><h3 class="item-title">{{ it[include.title] }}</h3><span class="item-period">{{ it[include.date] }}</span></div>
+{%- if it[include.sub] and it[include.sub] != "" -%}<p class="item-subtitle">{{ it[include.sub] }}</p>{%- endif -%}
+{%- if include.desc and it[include.desc] -%}<p class="item-desc">{{ it[include.desc] }}</p>{%- endif -%}
+</div>
+{%- endfor -%}
+</div>

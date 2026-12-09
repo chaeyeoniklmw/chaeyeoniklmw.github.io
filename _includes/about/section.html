@@ -1,9 +1,4 @@
-{%- comment -%}
-  Section wrapper. Usage:
-  {% capture body %}...{% endcapture %}
-  {% include about/section.html title="Publications" icon="fas fa-book" body=body %}
-{%- endcomment -%}
 <section class="about-section">
-<h2 class="about-section-title"><i class="{{ include.icon }} fa-fw"></i>{{ include.title }}</h2>
-{{ include.body }}
+<h2 class="section-title"><i class="{{ include.icon }}"></i>{{ include.title }}</h2>
+{{ include.content }}
 </section>
