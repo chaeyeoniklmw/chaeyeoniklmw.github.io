@@ -50,15 +50,14 @@ interests:
 
 publications:
   - title: >-
-      Stage-Gated Multi-Expert Model for Physics- and Process-Based Hard
+      A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard
       Anomaly Detection in Electric Sintering Furnaces
-    authors: "**Chaeyeon Kim** (sole first author)"
-    venue: Journal of the Institute of Electronics and Information Engineers (IEIE)
+    authors: "**Chaeyeon Kim**, Seungwan Woo, Ji-Yong Hwang, Hyun-Woo Oh"  # check 오현우 spelling
+    venue: Journal of the Institute of Electronics and Information Engineers (IEIE), Vol. 63, No. 11, pp. 135–148
     year: 2026
-    note: Accepted Sep. 2, 2026 · Scheduled for the Nov. 2026 issue
+    note: Sole first author · KCI
     badge: Journal
-    # paper: https://...
-    # code: https://github.com/chaeyeoniklmw/...
+    # paper: https://...   # paste the paper page URL here
 
   - title: >-
       Detecting Personal Information Exposure in Fashion E-Commerce Review

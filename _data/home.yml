@@ -10,8 +10,8 @@ statement: >-
   data** to detect risks on real process lines and trace their root causes.
 
 featured:
-  - title: Stage-Gated Multi-Expert Model for Hard Anomaly Detection in Electric Sintering Furnaces
-    venue: IEIE Journal · 2026 · Sole first author
+  - title: A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard Anomaly Detection in Electric Sintering Furnaces
+    venue: IEIE Journal, Vol. 63 No. 11 · 2026 · Sole first author
     label: SGME-HAD
     desc: >-
       Synthesized physics- and process-based anomalies from PLC data of 53
