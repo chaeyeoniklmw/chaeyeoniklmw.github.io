@@ -1,0 +1,22 @@
+{%- comment -%}
+  Org badge. Uses assets/img/logos/<logo>.(png|jpg|svg) if the file exists,
+  otherwise a Font Awesome icon (fa), otherwise a colored monogram (mono).
+  Usage: {% include about/logo.html e=entry %}
+{%- endcomment -%}
+{%- assign e = include.e -%}
+{%- assign logo_path = nil -%}
+{%- if e.logo -%}
+{%- for f in site.static_files -%}
+{%- if f.path contains '/assets/img/logos/' and f.basename == e.logo -%}{%- assign logo_path = f.path -%}{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+<div class="org-logo">
+{%- if logo_path -%}
+<img src="{{ logo_path | relative_url }}" alt="{{ e.org }}" loading="lazy">
+{%- elsif e.fa -%}
+<span class="org-mono org-fa" style="color:{{ e.color | default: '#6c5ce7' }}"><i class="{{ e.fa }}"></i></span>
+{%- else -%}
+{%- assign m = e.mono -%}{%- if m == nil or m == '' -%}{%- assign m = e.org | slice: 0, 2 -%}{%- endif -%}
+<span class="org-mono{% if m.size > 3 %} org-mono-sm{% endif %}" style="background:{{ e.color | default: '#6c5ce7' }};color:{{ e.text_color | default: '#fff' }}">{{ m }}</span>
+{%- endif -%}
+</div>

@@ -52,11 +52,14 @@ order: 1
 {%- endcapture -%}
 {%- include about/section.html title="Publications & Patents" icon="fas fa-book" body=body -%}
 {%- capture body -%}
-<div class="about-timeline">
+<div class="org-list">
 {%- for e in a.education -%}
-<div class="tl-item">
+<div class="org-item">
+{%- include about/logo.html e=e -%}
+<div class="org-body">
 <div class="tl-head"><div class="tl-title">{{ e.school }}<span class="tl-role"> — {{ e.degree }}</span></div><div class="tl-period">{{ e.period }}</div></div>
 <div class="tl-sub">{{ e.detail }}</div>
+</div>
 </div>
 {%- endfor -%}
 </div>

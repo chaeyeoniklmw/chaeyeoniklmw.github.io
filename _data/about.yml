@@ -52,12 +52,12 @@ publications:
   - title: >-
       A Stage-Gated Multi-Expert Model for Physics and Process-Informed Hard
       Anomaly Detection in Electric Sintering Furnaces
-    authors: "**Chaeyeon Kim**, Seungwan Woo, Ji-Yong Hwang, Hyun-Woo Oh"  # check 오현우 spelling
+    authors: "**Chaeyeon Kim**, Seungwan Woo, Ji-Yong Hwang, Hyeonwoo Oh"
     venue: Journal of the Institute of Electronics and Information Engineers (IEIE), Vol. 63, No. 11, pp. 135–148
     year: 2026
     note: Sole first author · KCI
     badge: Journal
-    # paper: https://...   # paste the paper page URL here
+    paper: https://paper.cricit.kr/user/listview/ieie2018/doc_rdoc.asp?catvalue=3&returnVal=RD_R&organCode=ieie&organCode2=ieie01&yearmonth=202611&page=1&dn=487499&step=&usernum=0&seid=
 
   - title: >-
       Detecting Personal Information Exposure in Fashion E-Commerce Review
@@ -73,13 +73,17 @@ patents:
   - title: >-
       Heater Degradation Detection Using Relative Electrical States Across
       Heating Zones and Normal Profiles by Process Progress
-    status: Full applications planned (KR & US)
+    status: Provisional applications filed (KR & US)
     desc: >-
       Combines relative electrical states across zones, progress-specific
       deviations from normal profiles and accumulated degradation indicators.
 
 education:
   - school: Seoul Women's University
+    org: Seoul Women's University
+    logo: swu
+    mono: SWU
+    color: "#6B2C91"
     degree: B.S. in Data Science
     period: 2022.03 – 2027.02 (expected)
     detail: GPA 3.73 / 4.5
@@ -88,27 +92,38 @@ research:
   - org: ETRI (Electronics and Telecommunications Research Institute)
     role: UST Research Intern
     period: 2026.07 – 2026.08
+    logo: etri
+    mono: ETRI
+    color: "#0068B7"
     sub: >-
-      Intelligent Manufacturing Research · Cloud-based self-learning platform
-      for ceramic industry DX
+      Physical AI Division, Autonomous Manufacturing Intelligence Lab ·
+      Cloud-based self-learning platform for ceramic industry DX
     items:
       - Analyzed PLC time series from 53 normal sintering cycles and defined 11 process stages from temperature and current patterns.
       - "Designed and synthesized physics-informed anomalies: gradual current decline, local electrical instability and delayed thermal response."
       - Designed **SGME-HAD**, activating Extra Trees, Ridge, Graph Forecasting and TCN experts per process stage.
       - Achieved **Macro Event-F1 0.9126** on synthetic anomalies and **0.0218 false alarms/h** on normal data (cycle-level 5-fold CV).
+      - "Outcome: sole-first-author IEIE journal paper (KCI) and provisional patent applications in Korea and the US."
 
   - org: AI Privacy Protection Lab, Seoul Women's University
     role: Undergraduate Researcher
     period: 2025.09 – 2026.02
-    sub: Department of Information Security
+    logo: swu
+    mono: SWU
+    color: "#6B2C91"
+    sub: "Department of Information Security · [Lab website](https://sites.google.com/view/aipl-swu)"
     items:
       - Ran synthetic-data experiments with DCGAN, VQ-VAE and ICL Transformer; analyzed privacy–utility trade-offs under recursive training.
       - Investigated rare-pattern and distribution-tail loss under mode collapse; explored stabilization through data curation.
       - Reviewed quality, diversity and coverage metrics (PRDC, Improved Precision & Recall, FID).
-      - Wrote a research plan on mode-collapse assessment; joined generative-model and privacy paper seminars.
+      - Wrote a research plan on mode-collapse assessment; led and joined generative-model paper seminars.
+      - Contributed to an integrated recognition–reasoning–protection framework for personal information using vision-language models (LVLM).
+      - Maintained the lab website.
 
 proposals:
   - org: National R&D Proposals — AI Privacy Protection Lab
+    mono: R&D
+    color: "#6B2C91"
     period: ""
     sub: Contributed to 4 proposals, **3 selected for funding**
     items:
@@ -118,10 +133,16 @@ proposals:
       - "LVLM privacy: research plan using open-vocabulary recognition, visual grounding and chain-of-thought reasoning."
   - org: CryptoLab Consortium Project — AI Privacy Protection Lab
     period: ""
+    mono: CL
+    color: "#1F3A5F"
+    sub: Consortium with Seoul National Univ., Yonsei Univ., KISA and Seoul Women's Univ.
     items:
       - Investigated utility preservation and re-identification risk evaluation for body-cam, drone and CCTV footage.
       - Compared attack-based evaluations (e.g., membership inference) against RFP performance criteria.
   - org: Kakao Industry–Academia Project — Tech for Impact
+    mono: K
+    color: "#FEE500"
+    text_color: "#191919"
     period: 2026.09 – 2026.12
     sub: Course-based collaboration with ZAONE
     items:
@@ -150,6 +171,11 @@ projects:
     tags: [KoBERT, ELECTRA, NLP]
     desc: Developed and compared KoBERT / ELECTRA classifiers for 13 news themes.
 
+  - title: Google Solution Challenge APAC 2025
+    period: 2025
+    tags: [Healthcare AI, Prediction]
+    desc: AI that predicts blood-glucose response from food.
+
   - title: LG Aimers 6th — Pregnancy Prediction Challenge
     period: 2025
     tags: [LightGBM, Tabular ML]
@@ -174,35 +200,64 @@ awards:
     year: 2024
 
 teaching:
-  - org: LG Discovery Lab
-    role: University CREW
+  - org: LG Discovery Lab Seoul
+    role: University CREW · Youth AI Tutor
     period: 2024.08 – 2026.06
-    desc: Taught SLAM-based driving, smart-factory defect classification and EXAONE; mentored an 8-week advanced project.
+    logo: lg
+    mono: LG
+    color: "#A50034"
+    desc: >-
+      Taught AI agents, language, vision and data intelligence, AI humans,
+      SLAM-based driving and smart-factory defect classification (EXAONE).
+      Long-term mentor for an 8-week project on LG's MAVIN CLOUD AI platform.
   - org: Changdong Youth Center
+    mono: CD
+    color: "#2E86AB"
     role: Digital Education Intern
     period: 2024.08 – 2024.12
     desc: Hands-on workshops on 3D printing, laser cutting and robot coding.
   - org: Nowon And Teacher
+    mono: NW
+    color: "#3BA55C"
     role: Instructor
     period: 2023.03 – Present
     desc: Coding and prototyping with MODI IoT modules; drone, AR and VR workshops.
+  - org: Alpaco
+    role: AI Education Mentor
+    period: ""
+    mono: A
+    color: "#FF6B35"
+    desc: Mentored learners in an AI education program.
   - org: KT Online Mentoring Program
+    mono: kt
+    color: "#E4002B"
     role: Mentor
     period: 2024.05 – 2024.10 / 2026.05 – 2026.12
     desc: Online math and English tutoring for middle-school students.
 
 leadership:
-  - org: GDG on Campus
+  - org: GDG on Campus SWU (Google Developer Groups)
     role: Organizing Team
+    logo: gdg
+    fa: fab fa-google
+    color: "#4285F4"
     period: 2023.09 – 2025.09
     desc: Ran study groups and club activities; supported service deployment and demo-day booths.
   - org: TAVE
     role: AI Division Lead
+    mono: TAVE
+    color: "#111111"
     period: 2025.03 – 2025.08
     desc: Coordinated the AI division; joined a news theme classification project.
   - org: HYBLOCK (Hanyang University Blockchain Society)
-    period: 2026.03 – 2026.12
-    desc: Research and presentations on real-world assets (RWA) and cross-chain technologies.
+    period: 2026.03 – 2027.03
+    logo: hyblock
+    mono: HY
+    color: "#0E1A3A"
+    desc: >-
+      Research and presentations on real-world assets (RWA) and cross-chain
+      technologies; published an article on RWA tokenization and liquidity
+      analysis on Medium.
 
 skills:
   - group: Programming

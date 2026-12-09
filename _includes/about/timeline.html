@@ -1,10 +1,12 @@
 {%- comment -%}
-  Renders a list of entries with org / role / period / sub / items / desc.
+  Renders entries with logo / org / role / period / sub / items / desc.
   Usage: {% include about/timeline.html entries=site.data.about.research %}
 {%- endcomment -%}
-<div class="about-timeline">
+<div class="org-list">
 {%- for e in include.entries -%}
-<div class="tl-item">
+<div class="org-item">
+{%- include about/logo.html e=e -%}
+<div class="org-body">
 <div class="tl-head">
 <div class="tl-title">{{ e.org }}{% if e.role %}<span class="tl-role"> — {{ e.role }}</span>{% endif %}</div>
 {%- if e.period and e.period != "" -%}<div class="tl-period">{{ e.period }}</div>{%- endif -%}
@@ -16,6 +18,7 @@
 {%- for it in e.items -%}<li>{{ it | markdownify | remove: '<p>' | remove: '</p>' }}</li>{%- endfor -%}
 </ul>
 {%- endif -%}
+</div>
 </div>
 {%- endfor -%}
 </div>
